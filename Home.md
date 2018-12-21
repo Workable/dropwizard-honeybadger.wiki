@@ -1,1 +1,1 @@
-Welcome to the dropwizard-honeybadger wiki! By: MOHAMMED ISRAIL
+Welcome to the dropwizard-honeybadger wiki!
